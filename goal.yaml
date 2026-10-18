@@ -239,7 +239,7 @@ strategies:
   python:
     test: bash -lc 'unset PYTEST_ADDOPTS; pytest tests/ -v'
     build: python -m build
-    publish: twine upload dist/regix-{version}*
+    publish: twine upload --skip-existing dist/regix-{version}*
     publish_enabled: true
     dependencies:
       file: requirements.txt

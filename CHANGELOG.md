@@ -25,6 +25,14 @@
 - `GateCheck` now carries `file`/`symbol` so gate violations can be attributed
   to a specific location in output.
 
+## [0.1.34] - 2026-10-18
+
+### Docs
+- Update README.md
+
+### Other
+- Update uv.lock
+
 ## [0.1.33] - 2026-07-06
 
 ### Docs
