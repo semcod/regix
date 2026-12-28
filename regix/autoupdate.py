@@ -163,7 +163,7 @@ def check_for_updates(
                     )
                     sys.stderr.flush()
                     _spawn_background_upgrade(pkg_name)
-                else:
+                elif sys.stderr.isatty():
                     sys.stderr.write(
                         "\n💡 [" + pkg_name + "] Nowa wersja dostępna: "
                         + current_version + " → " + cached_latest + "\n"
